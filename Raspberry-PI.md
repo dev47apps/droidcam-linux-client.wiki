@@ -28,6 +28,7 @@ libasound2-dev
 libspeex-dev
 libusbmuxd-dev
 libplist-dev
+libspeex-dev
 ```
 - go to droidcam source directory
 - `make droidcam-cli`, and `make droidcam` for GUI client
