@@ -5,7 +5,7 @@ Here is the list of steps (for Raspberry Pi 4B, written by [kichel98](https://gi
 After you enter IP number that is shown in app into the browser's address bar, you should see image from your camera.
 
 2. In order to use droidcam, you need to install **libjpeg-turbo**. 
-Download it from [this link](https://sourceforge.net/projects/libjpeg-turbo/files/2.0.4/libjpeg-turbo-2.0.4.tar.gz) and extract.
+Download it from [this link](https://github.com/libjpeg-turbo/libjpeg-turbo/releases/tag/2.0.6) and extract.
 Unfortunately, I guess it is required to compile it from source by oneself on Pi. [*BUILDING.md*](https://github.com/libjpeg-turbo/libjpeg-turbo/blob/master/BUILDING.md) (Build Procedure > Un*x) is helpful.
 Execute these commands:
 ```
