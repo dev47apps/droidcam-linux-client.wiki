@@ -21,7 +21,7 @@ where **{build_directory}** is */opt/libjpeg-turbo/lib32* (if doesn't exist, cre
 - install linux-headers by executing `sudo apt install raspberrypi-kernel-headers`
 - install required dependencies (warning: `gtk` is huge library used to GUI, you can omit it): 
 ```
-gtk+-3.0
+gtk+-3.0 # only need for the GUI client
 libavutil-dev
 libswscale-dev
 libasound2-dev
