@@ -13,9 +13,15 @@ cd {build_directory}
 cmake -G"Unix Makefiles" {source_directory}
 make
 ```
-where **{build_directory}** is */opt/libjpeg-turbo/lib32* (if doesn't exist, create these empty directories) and **{source_directory}** is path to directory which you extracted libjpeg-turbo to. Try 'cmake -G"Unix Makefiles" **-S** {source_directory}' if you get path not found errors
+where **{build_directory}** is */opt/libjpeg-turbo/lib32* (if doesn't exist, create these empty directories) and **{source_directory}** is path to directory which you extracted libjpeg-turbo to. Try 'cmake -G"Unix Makefiles" **-S** {source_directory}` if you get path not found errors.
 
-3. Now we can install droidcam, according to instructions on [GitHub](https://github.com/dev47apps/droidcam/blob/master/linux/README.md).
+Next, copy the 'include' directory from the downloaded source directory to `/opt/libjpeg-turbo/`. In the end:
+```
+/opt/libjpeg-turbo/include  # turbojpeg.h will be here
+/opt/libjpeg-turbo/lib32    # libturbojpeg.a will be here
+```
+
+3. Now we can install droidcam, according to instructions on [GitHub](https://github.com/dev47apps/droidcam).
 
 - download droidcam from GitHub
 - install linux-headers by executing `sudo apt install raspberrypi-kernel-headers`
