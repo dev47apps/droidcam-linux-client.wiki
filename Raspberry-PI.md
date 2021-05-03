@@ -14,7 +14,7 @@ make
 ```
 Try 'cmake -G"Unix Makefiles" **-S** .` if you get path not found errors.
 
-You can then either run `sudo make install` to install directly, or `make deb` to create a deb package and install that instead: `sudo dpkg -i libjpeg-turbo_2.1.0_amd64.deb`. The deb package option is nicer since you can later update or remove libjpeg-turbo using `dpkg`.
+You can then either run `sudo make install` to install directly, or `make deb` to create a deb package and install that instead: `sudo dpkg -i libjpeg-turbo_XXX.deb`. The deb package option is nicer since you can later update or remove libjpeg-turbo using `dpkg`.
 
 In the end, you should have
 ```
