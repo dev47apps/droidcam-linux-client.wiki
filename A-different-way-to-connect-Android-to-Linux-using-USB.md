@@ -7,3 +7,5 @@ Connect the phone to your Linux system with a USB cable.  Go to the choices for 
 Then just fire up the client using the IP address on the Android app.  You'll be running the network traffic over the private USB cable.
 
 This may work with Window systems too - given that the USB network connecting works there as well.
+
+Oh, and this also means the 'phone will be charging whilst you run it....
